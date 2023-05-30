@@ -1,2 +1,3 @@
-Welcome to the ME433 wiki!
+Welcome to the ME433 Homework 4 Wiki
 ![PCB](![image](https://github.com/wolflukas/ME433/assets/129345224/d4f75587-f2f1-4c2a-b40f-c4aa9bdca622))
+![Schematic](![image](https://github.com/wolflukas/ME433/assets/129345224/c0b8b2cb-a914-4e90-9b17-140781c4fe26))
